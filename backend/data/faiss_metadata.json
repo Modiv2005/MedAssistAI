@@ -1,0 +1,254 @@
+[
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Structured Test Results:\n----------------------------------------------------------------------\nTest Name                 Value        Unit         Range           Status    \n----------------------------------------------------------------------\nHemoglobin                11.2         g/dL         12.0-17.5       \u2193 LOW\nRed Blood Cells (RBC)     4.1          million/\u00b5L   4.5-5.5         \u2193 LOW\nHematocrit                34.5         %            36.0-54.0       \u2193 LOW\nMCV                       84.1         fL           80.0-100.0      \u2713 Normal\nMCH                       27.3         pg           27.0-33.0       \u2713 Normal\nMCHC                      32.5         g/dL         31.5-35.5       \u2713 Normal\nRDW                       14.2         %            11.5-14.5       \u2713 Normal\nGlucose (Fasting)         142.0        mg/dL        70.0-100.0      \u2191 HIGH\nBlood Urea Nitrogen (BUN) 22.0         mg/dL        7.0-20.0        \u2191 HIGH\nCreatinine                1.1          mg/dL        0.7-1.3         \u2713 Normal\nSodium                    141.0        mEq/L        136.0-145.0     \u2713 Normal\nPotassium                 4.2          mEq/L        3.5-5.0         \u2713 Normal\nChloride                  102.0        mEq/L        98.0-106.0      \u2713 Normal\nCalcium                   9.5          mg/dL        8.5-10.5        \u2713 Normal\nTotal Protein             7.1          g/dL         6.0-8.3         \u2713 Normal\nAlbumin                   4.2          g/dL         3.5-5.5         \u2713 Normal\nTotal Cholesterol         245.0        mg/dL        0.0-200.0       \u2191 HIGH\nTriglycerides             198.0        mg/dL        0.0-150.0       \u2191 HIGH\nHDL Cholesterol           38.0         mg/dL        40.0-60.0       \u2193 LOW\nLDL Cholesterol           167.0        mg/dL        0.0-100.0       \u2191 HIGH\nVLDL                      40.0         mg/dL        5.0-40.0        \u2713 Normal\n----------------------------------------------------------------------",
+    "chunk_index": 0,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Hemoglobin\nValue: 11.2 g/dL\nReference Range: 12.0-17.5\nStatus: LOW\nReport: sample_blood_report.txt",
+    "chunk_index": 1,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Red Blood Cells (RBC)\nValue: 4.1 million/\u00b5L\nReference Range: 4.5-5.5\nStatus: LOW\nReport: sample_blood_report.txt",
+    "chunk_index": 2,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Hematocrit\nValue: 34.5 %\nReference Range: 36.0-54.0\nStatus: LOW\nReport: sample_blood_report.txt",
+    "chunk_index": 3,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: MCV\nValue: 84.1 fL\nReference Range: 80.0-100.0\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 4,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: MCH\nValue: 27.3 pg\nReference Range: 27.0-33.0\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 5,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: MCHC\nValue: 32.5 g/dL\nReference Range: 31.5-35.5\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 6,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: RDW\nValue: 14.2 %\nReference Range: 11.5-14.5\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 7,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Glucose (Fasting)\nValue: 142.0 mg/dL\nReference Range: 70.0-100.0\nStatus: HIGH\nReport: sample_blood_report.txt",
+    "chunk_index": 8,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Blood Urea Nitrogen (BUN)\nValue: 22.0 mg/dL\nReference Range: 7.0-20.0\nStatus: HIGH\nReport: sample_blood_report.txt",
+    "chunk_index": 9,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Creatinine\nValue: 1.1 mg/dL\nReference Range: 0.7-1.3\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 10,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Sodium\nValue: 141.0 mEq/L\nReference Range: 136.0-145.0\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 11,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Potassium\nValue: 4.2 mEq/L\nReference Range: 3.5-5.0\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 12,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Chloride\nValue: 102.0 mEq/L\nReference Range: 98.0-106.0\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 13,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Calcium\nValue: 9.5 mg/dL\nReference Range: 8.5-10.5\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 14,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Total Protein\nValue: 7.1 g/dL\nReference Range: 6.0-8.3\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 15,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Albumin\nValue: 4.2 g/dL\nReference Range: 3.5-5.5\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 16,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Total Cholesterol\nValue: 245.0 mg/dL\nReference Range: 0.0-200.0\nStatus: HIGH\nReport: sample_blood_report.txt",
+    "chunk_index": 17,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: Triglycerides\nValue: 198.0 mg/dL\nReference Range: 0.0-150.0\nStatus: HIGH\nReport: sample_blood_report.txt",
+    "chunk_index": 18,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: HDL Cholesterol\nValue: 38.0 mg/dL\nReference Range: 40.0-60.0\nStatus: LOW\nReport: sample_blood_report.txt",
+    "chunk_index": 19,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: LDL Cholesterol\nValue: 167.0 mg/dL\nReference Range: 0.0-100.0\nStatus: HIGH\nReport: sample_blood_report.txt",
+    "chunk_index": 20,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Test: VLDL\nValue: 40.0 mg/dL\nReference Range: 5.0-40.0\nStatus: NORMAL\nReport: sample_blood_report.txt",
+    "chunk_index": 21,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "MEDICAL LABORATORY REPORT\n=========================\n\nPatient Name: John Smith\nPatient ID: P-2024-78542\nDate of Birth: 15/03/1985\nReport Date: 01/15/2024\nReferring Physician: Dr. Sarah Johnson\nLab Reference: LAB-2024-001",
+    "chunk_index": 22,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "COMPLETE BLOOD COUNT (CBC)\n--------------------------\nTest Name                   Value       Unit            Reference Range\nHemoglobin                  11.2        g/dL            12.0 - 17.5\nRed Blood Cells (RBC)       4.1         million/\u00b5L      4.5 - 5.5\nWhite Blood Cells (WBC)     12.8        x10\u00b3/\u00b5L         4.0 - 11.0\nPlatelet Count              245         x10\u00b3/\u00b5L         150 - 400\nHematocrit                  34.5        %               36.0 - 54.0\nMCV                         84.1        fL              80.0 - 100.0\nMCH                         27.3        pg              27.0 - 33.0\nMCHC                        32.5        g/dL            31.5 - 35.5\nRDW                         14.2        %               11.5 - 14.5",
+    "chunk_index": 23,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "COMPREHENSIVE METABOLIC PANEL\n------------------------------\nTest Name                   Value       Unit            Reference Range\nGlucose (Fasting)           142         mg/dL           70 - 100\nBlood Urea Nitrogen (BUN)   22          mg/dL           7 - 20\nCreatinine                  1.1         mg/dL           0.7 - 1.3\nSodium                      141         mEq/L           136 - 145\nPotassium                   4.2         mEq/L           3.5 - 5.0\nChloride                    102         mEq/L           98 - 106\nCalcium                     9.5         mg/dL           8.5 - 10.5\nTotal Protein               7.1         g/dL            6.0 - 8.3\nAlbumin                     4.2         g/dL            3.5 - 5.5",
+    "chunk_index": 24,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "LIPID PANEL\n-----------\nTest Name                   Value       Unit            Reference Range\nTotal Cholesterol           245         mg/dL           0 - 200\nTriglycerides               198         mg/dL           0 - 150\nHDL Cholesterol             38          mg/dL           40 - 60\nLDL Cholesterol             167         mg/dL           0 - 100\nVLDL                        40          mg/dL           5 - 40",
+    "chunk_index": 25,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "INTERPRETATION:\n- Hemoglobin is LOW (11.2 g/dL vs normal 12.0-17.5). Mild anemia detected.\n- WBC count is HIGH (12.8 x10\u00b3/\u00b5L vs normal 4.0-11.0). May indicate infection or inflammation.\n- Hematocrit is LOW (34.5% vs normal 36.0-54.0). Consistent with mild anemia.\n- Fasting Glucose is HIGH (142 mg/dL vs normal 70-100). Suggestive of pre-diabetes or diabetes. Further evaluation recommended.\n- BUN is slightly HIGH (22 mg/dL vs normal 7-20).\n- Total Cholesterol is HIGH (245 mg/dL vs normal <200). Hypercholesterolemia.\n- Triglycerides are HIGH (198 mg/dL vs normal <150). Hypertriglyceridemia.\n- HDL is LOW (38 mg/dL vs normal 40-60). Low protective cholesterol.\n- LDL is HIGH (167 mg/dL vs normal <100). Elevated bad cholesterol.",
+    "chunk_index": 26,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  },
+  {
+    "report_id": "3fb49a53",
+    "source": "sample_blood_report.txt",
+    "text": "Note: This report is for informational purposes. Please consult your physician for interpretation and treatment.",
+    "chunk_index": 27,
+    "report_type": "metabolic_panel",
+    "date": "2024-01-15",
+    "patient_id": "P-2024-78542"
+  }
+]

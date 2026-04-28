@@ -1,0 +1,63 @@
+RADIOLOGY REPORT — MRI BRAIN
+============================
+
+Patient Name: Jane Doe
+Patient ID: P-2024-91203
+Date of Birth: 22/07/1972
+Report Date: 02/10/2024
+Referring Physician: Dr. Michael Chen
+Radiologist: Dr. Robert Williams
+
+EXAMINATION: MRI Brain without and with contrast
+
+CLINICAL HISTORY: Patient presents with recurrent headaches and occasional dizziness over the past 3 months. Rule out intracranial pathology.
+
+TECHNIQUE:
+Multiplanar, multisequence MRI of the brain was performed on a 3.0 Tesla MRI scanner without and with intravenous administration of 15 mL of Gadolinium contrast. Sequences include T1-weighted, T2-weighted, FLAIR, DWI, ADC map, and post-contrast T1-weighted images.
+
+FINDINGS:
+
+Brain Parenchyma:
+- No evidence of acute infarction on diffusion-weighted imaging.
+- No intracranial hemorrhage identified.
+- A small 4mm focus of T2/FLAIR hyperintensity is noted in the right frontal subcortical white matter, likely representing a nonspecific gliotic focus. No associated mass effect or enhancement.
+- Remaining brain parenchyma demonstrates normal signal intensity.
+- Gray-white matter differentiation is preserved.
+
+Ventricles and CSF Spaces:
+- Ventricular system is normal in size and configuration.
+- No hydrocephalus.
+- Basal cisterns are patent.
+
+Midline Structures:
+- No midline shift.
+- Corpus callosum is intact.
+
+Extra-axial Spaces:
+- No extra-axial fluid collections.
+- No meningeal enhancement.
+
+Sella and Parasellar Region:
+- Pituitary gland is normal in size and signal.
+- Optic chiasm appears normal.
+
+Posterior Fossa:
+- Cerebellum and brainstem are normal in appearance.
+- Fourth ventricle is normal.
+
+Calvarium and Scalp:
+- No calvarial abnormality.
+- Mastoid air cells and paranasal sinuses are clear.
+
+Vascular Structures:
+- Major intracranial vessels demonstrate normal flow voids.
+- No aneurysm or vascular malformation identified.
+
+IMPRESSION:
+1. Small nonspecific T2/FLAIR hyperintensity in the right frontal subcortical white matter, measuring approximately 4mm. This is a nonspecific finding that may represent a small vessel ischemic change or gliotic focus. Clinical correlation recommended. Follow-up MRI in 6-12 months may be considered if clinically indicated.
+2. No evidence of acute intracranial pathology.
+3. No mass, hemorrhage, or midline shift.
+4. Otherwise normal MRI of the brain.
+
+Reported by: Dr. Robert Williams, MD
+Board Certified Radiologist
